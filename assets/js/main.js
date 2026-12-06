@@ -70,8 +70,22 @@
     chipDark: 'Qorongʻi mavzu',
     chipVoice: 'Ovozli oʻqish',
     chipBig: 'Yirik matn',
-    altExplain: 'Dars ekrani: «Tramvay yoʻli bilan kesishuv» belgisi boʻyicha javob tahlili',
-    altSign: 'Maʼlumotnomadagi 3.35 «Ekologik zona» belgisi kartochkasi',
+    altExplain: 'Dars ekrani: toʻxtash chizigʻi boʻyicha javob tahlili',
+    altSign: 'Maʼlumotnoma: raqami va nomi bilan taqiqlovchi belgilar',
+    altScheme: 'Chizmali bilet: avtobus bekati yonida qayerda toʻxtash taqiqlanadi',
+    altProgress: 'Natijalar ekrani: imtihonga tayyorlik, oʻtilgan darslar va faollik grafigi',
+    s0k: 'Biletlar',
+    s0t: 'Chizma va belgilardagi savollar',
+    s0d: 'Har bir vaziyat chizilgan: chorraha, avtomobillar, chiziqlar, belgilar. Savol nima haqida ekani birinchi qarashdayoq tushunarli.',
+    s0a: 'Chizmalarni kattalashtirish mumkin',
+    s0b: 'Savollardagi belgilar — yoʻldagidek',
+    s0c: 'Sinov imtihoni: 25 daqiqada 20 ta bilet',
+    s3k: 'Natijalar',
+    s3t: 'Imtihonga qachon tayyor ekaningiz koʻrinadi',
+    s3d: 'Tayyorlik mavzular, xatolar va oxirgi sinov imtihonlari boʻyicha hisoblanadi. Grafik qanchalik tez-tez shugʻullanayotganingizni koʻrsatadi.',
+    s3a: 'Tayyorlik foizda',
+    s3b: '7 va 30 kunlik faollik',
+    s3c: 'Kunlik maqsad va ketma-ket kunlar',
     s1k: 'Tahlil',
     s1t: 'Shunchaki «toʻgʻri» yoki «notoʻgʻri» emas',
     s1d: 'Har bir javobdan keyin izoh: nega bu variant toʻgʻri va nega boshqalari notoʻgʻri. Manba kerak boʻlsa — qoida bir bosishda ochiladi.',
@@ -80,7 +94,7 @@
     s1c: 'Qiyin savollarni xatchoʻplarga saqlash mumkin',
     s2k: 'Maʼlumotnoma',
     s2t: 'Qoidalar va belgilar doim yoningizda',
-    s2d: 'Lex.uz dan YHQ toʻliq matni va izohli belgi kartochkalari. Keraklisini raqam yoki nom boʻyicha toping — tarmoqsiz ham.',
+    s2d: 'Lex.uz dan YHQ toʻliq matni va toifalar boʻyicha barcha belgilar, raqami va izohi bilan. Keraklisini raqam yoki nom boʻyicha toping — tarmoqsiz ham.',
     s2a: 'Rasmlari bilan 290 dan ortiq belgi',
     s2b: 'Lex.uz bilan solishtirilgan sana ilovaning oʻzida',
     s2c: 'Oʻzbek va rus tillari — bir bosishda almashtirish',
@@ -176,6 +190,9 @@
       document.title = META[lang].title;
       if (descTag) descTag.content = META[lang].desc;
     }
+    document.querySelectorAll('img[data-shot]').forEach(function (img) {
+      img.src = 'assets/img/screens/' + lang + '/' + img.getAttribute('data-shot') + '.webp';
+    });
     document.querySelectorAll('[data-lang]').forEach(function (b) {
       b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang));
     });

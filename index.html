@@ -81,8 +81,8 @@
       </div>
 
       <div class="stage" aria-hidden="true">
-        <div class="phone phone--back"><img src="assets/img/screens/reference.png" alt="" width="1080" height="2160"></div>
-        <div class="phone phone--front"><img src="assets/img/screens/explanation.png" alt="" width="1080" height="2160" fetchpriority="high"></div>
+        <div class="phone phone--back"><img data-shot="signs" src="assets/img/screens/ru/signs.webp" alt="" width="720" height="1488"></div>
+        <div class="phone phone--front"><img data-shot="ticket" src="assets/img/screens/ru/ticket.webp" alt="" width="720" height="1488" fetchpriority="high"></div>
         <div class="float-card float-card--offline">
           <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 8.8a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16.2a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r="1.2" fill="currentColor"/><path d="M3 3l18 18"/></svg></span>
           <span><b data-i18n="cardOfflineB">Офлайн</b><span data-i18n="cardOffline">интернет не нужен</span></span>
@@ -199,8 +199,22 @@
   <!-- ============ SHOWCASE ============ -->
   <section class="section section--alt">
     <div class="wrap">
+      <div class="show show--flip">
+        <div class="show__media reveal"><div class="phone"><img data-shot="scheme" src="assets/img/screens/ru/scheme.webp" alt="Билет со схемой перекрёстка: где автомобиль A должен остановиться" data-i18n-alt="altScheme" width="720" height="1488" loading="lazy"></div></div>
+        <div class="show__text reveal">
+          <span class="kicker" data-i18n="s0k">Билеты</span>
+          <h3 data-i18n="s0t">Вопросы на схемах и знаках</h3>
+          <p data-i18n="s0d">Каждая ситуация нарисована: перекрёсток, машины, разметка, знаки. Понятно с первого взгляда, о чём вопрос.</p>
+          <ul class="ticks">
+            <li data-i18n="s0a">Схемы можно увеличить</li>
+            <li data-i18n="s0b">Знаки в вопросах — как на дороге</li>
+            <li data-i18n="s0c">Пробный экзамен: 20 билетов за 25 минут</li>
+          </ul>
+        </div>
+      </div>
+
       <div class="show">
-        <div class="show__media reveal"><div class="phone"><img src="assets/img/screens/explanation.png" alt="Экран урока: разбор ответа про знак «Пересечение с трамвайной линией»" data-i18n-alt="altExplain" width="1080" height="2160" loading="lazy"></div></div>
+        <div class="show__media reveal"><div class="phone"><img data-shot="explanation" src="assets/img/screens/ru/explanation.webp" alt="Экран урока: разбор ответа про остановку у знака STOP" data-i18n-alt="altExplain" width="720" height="1488" loading="lazy"></div></div>
         <div class="show__text reveal">
           <span class="kicker" data-i18n="s1k">Разбор</span>
           <h3 data-i18n="s1t">Не просто «верно» или «неверно»</h3>
@@ -214,15 +228,29 @@
       </div>
 
       <div class="show show--flip">
-        <div class="show__media reveal"><div class="phone"><img src="assets/img/screens/sign-card.png" alt="Карточка знака 3.35 «Экологическая зона» в справочнике" data-i18n-alt="altSign" width="1080" height="2160" loading="lazy"></div></div>
+        <div class="show__media reveal"><div class="phone"><img data-shot="signs" src="assets/img/screens/ru/signs.webp" alt="Справочник: запрещающие знаки с номерами и названиями" data-i18n-alt="altSign" width="720" height="1488" loading="lazy"></div></div>
         <div class="show__text reveal">
           <span class="kicker" data-i18n="s2k">Справочник</span>
           <h3 data-i18n="s2t">Правила и знаки всегда под рукой</h3>
-          <p data-i18n="s2d">Полный текст ПДД с Lex.uz и карточки знаков с описанием. Найдите нужное по номеру или по названию — даже без сети.</p>
+          <p data-i18n="s2d">Полный текст ПДД с Lex.uz и все знаки по категориям, с номерами и описанием. Найдите нужное по номеру или по названию — даже без сети.</p>
           <ul class="ticks">
             <li data-i18n="s2a">Более 290 знаков с картинками</li>
             <li data-i18n="s2b">Дата сверки с Lex.uz прямо в приложении</li>
             <li data-i18n="s2c">Русский и узбекский — переключение в одно касание</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="show">
+        <div class="show__media reveal"><div class="phone"><img data-shot="progress" src="assets/img/screens/ru/progress.webp" alt="Экран прогресса: готовность к экзамену, пройденные уроки и график активности" data-i18n-alt="altProgress" width="720" height="1488" loading="lazy"></div></div>
+        <div class="show__text reveal">
+          <span class="kicker" data-i18n="s3k">Прогресс</span>
+          <h3 data-i18n="s3t">Видно, когда вы готовы к экзамену</h3>
+          <p data-i18n="s3d">Готовность считается по темам, ошибкам и последним пробным экзаменам. График показывает, как часто вы занимаетесь.</p>
+          <ul class="ticks">
+            <li data-i18n="s3a">Готовность в процентах</li>
+            <li data-i18n="s3b">Активность за 7 и 30 дней</li>
+            <li data-i18n="s3c">Цель на день и серия дней подряд</li>
           </ul>
         </div>
       </div>
