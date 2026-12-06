@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yoʻl Lab — тренажёр ПДД Узбекистана, категория B</title>
+<meta name="description" content="Офлайн-тренажёр ПДД Узбекистана для категории B: уроки по 5 минут, пробный экзамен, разбор ошибок, справочник знаков. На русском и узбекском, без интернета и регистрации.">
+<meta name="theme-color" content="#17203b">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon-512.png">
+<link rel="alternate" hreflang="ru" href="./?lang=ru">
+<link rel="alternate" hreflang="uz" href="./?lang=uz">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yoʻl Lab — тренажёр ПДД Узбекистана">
+<meta property="og:description" content="Уроки по 5 минут, пробный экзамен и справочник знаков. Без интернета. RU / UZ.">
+<meta property="og:image" content="assets/img/og.png">
+<link rel="preload" href="assets/fonts/Manrope.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+  // Theme and language before first paint, so the page never flashes.
+  (function () {
+    var d = document.documentElement, s = localStorage;
+    d.classList.remove('no-js');
+    var t = s.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    d.setAttribute('data-theme', t);
+    var q = new URLSearchParams(location.search).get('lang');
+    var l = q || s.getItem('lang') || ((navigator.language || '').slice(0, 2) === 'uz' ? 'uz' : 'ru');
+    d.lang = l === 'uz' ? 'uz' : 'ru';
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">К содержанию</a>
+
+<header class="header" id="top">
+  <div class="wrap header__row">
+    <a class="brand" href="#top" aria-label="Yoʻl Lab">
+      <img src="assets/img/logo.svg" alt="" width="36" height="36">
+      Yoʻl Lab
+    </a>
+    <nav class="nav" aria-label="Разделы" data-i18n-aria="navLabel">
+      <a href="#features" data-i18n="navFeatures">Возможности</a>
+      <a href="#how" data-i18n="navHow">Как это работает</a>
+      <a href="#faq" data-i18n="navFaq">Вопросы</a>
+      <a href="privacy.html" data-keep-lang data-i18n="navPrivacy">Конфиденциальность</a>
+    </nav>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Язык / Til">
+        <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+        <button type="button" data-lang="uz" aria-pressed="false">UZ</button>
+      </div>
+      <button type="button" class="icon-btn" data-theme-toggle aria-label="Сменить тему" data-i18n-aria="theme">
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1Z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <span class="eyebrow"><b data-i18n="badge">B</b><span data-i18n="eyebrow">ПДД Республики Узбекистан · категория B</span></span>
+        <h1 data-i18n="heroTitle">Теория ПДД — <em>по&nbsp;5&nbsp;минут</em> в&nbsp;день</h1>
+        <p class="hero__lead" data-i18n="heroLead">Уроки на схемах, разбор каждой ошибки и пробный экзамен в формате настоящего. Работает без интернета, на русском и узбекском.</p>
+        <div class="hero__cta">
+          <a class="btn btn--play" data-play href="#" aria-disabled="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.6v16.8c0 .8.9 1.3 1.6.9l14-8.4c.7-.4.7-1.4 0-1.8l-14-8.4C5.9 2.3 5 2.8 5 3.6Z" fill="#3747bd"/><path d="M5 3.6 14 12l-9 8.4" fill="none" stroke="#a9e4e7" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <span><small data-i18n="playSmall">Скоро в</small><b>Google Play</b></span>
+          </a>
+          <a class="btn btn--ghost" href="#features" data-i18n="heroMore">Что внутри</a>
+        </div>
+        <ul class="hero__facts">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="fact1">Без интернета</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="fact2">Без регистрации</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="fact3">Без рекламы</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>RU / UZ</span></li>
+        </ul>
+      </div>
+
+      <div class="stage" aria-hidden="true">
+        <div class="phone phone--back"><img src="assets/img/screens/reference.png" alt="" width="1080" height="2160"></div>
+        <div class="phone phone--front"><img src="assets/img/screens/explanation.png" alt="" width="1080" height="2160" fetchpriority="high"></div>
+        <div class="float-card float-card--offline">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 8.8a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16.2a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r="1.2" fill="currentColor"/><path d="M3 3l18 18"/></svg></span>
+          <span><b data-i18n="cardOfflineB">Офлайн</b><span data-i18n="cardOffline">интернет не нужен</span></span>
+        </div>
+        <div class="float-card float-card--exam">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9.5 2.5h5"/></svg></span>
+          <span><b data-i18n="cardExamB">20 вопросов</b><span data-i18n="cardExam">за 25 минут</span></span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__base"></div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="kicker" data-i18n="featKicker">Возможности</span>
+        <h2 data-i18n="featTitle">Всё для теории — в одном приложении</h2>
+        <p data-i18n="featLead">От первого урока до пробного экзамена. Короткие занятия, понятные объяснения и повторение именно того, где вы ошибаетесь.</p>
+      </div>
+
+      <div class="bento">
+        <article class="card card--dark span-7 reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9.5 2.5h5"/></svg></div>
+          <h3 data-i18n="f2t">Пробный экзамен</h3>
+          <p data-i18n="f2d">20 вопросов за 25 минут, как на настоящем экзамене: один правильный ответ на вопрос. После — разбор каждой ошибки.</p>
+          <div class="timer">
+            <div class="ring">
+              <svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="54"/><circle class="bar" cx="60" cy="60" r="54"/></svg>
+              <span><span>25:00<small data-i18n="min">минут</small></span></span>
+            </div>
+            <div class="stats">
+              <div><b>20</b><span data-i18n="statQ">вопросов</span></div>
+              <div><b>1</b><span data-i18n="statA">верный ответ в каждом</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card span-5 reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2Zm0 0A1.5 1.5 0 0 0 5.5 21H18"/><path d="M8 7.5h6M8 11h4"/></svg></div>
+          <h3 data-i18n="f1t">Урок на 5 минут</h3>
+          <p data-i18n="f1d">Каждый вопрос показан на схеме: перекрёстки, перестроения, обгон, остановка. Разбор сразу после ответа — со ссылкой на пункт ПДД.</p>
+          <div class="offline-chip"><span data-i18n="chip1">Перекрёстки</span><span data-i18n="chip2">Обгон</span><span data-i18n="chip3">Остановка</span></div>
+        </article>
+
+        <article class="card span-6 reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7.5V12l3 2"/></svg></div>
+          <h3 data-i18n="f3t">Разбор ошибок</h3>
+          <p data-i18n="f3d">Ошибки и слабые темы возвращаются по интервалам, пока правило не запомнится.</p>
+          <div class="spaced" aria-label="1, 3, 7, 14">
+            <span>1<small data-i18n="d1">день</small></span><i></i>
+            <span>3<small data-i18n="d3">дня</small></span><i></i>
+            <span>7<small data-i18n="d7">дней</small></span><i></i>
+            <span>14<small data-i18n="d14">дней</small></span>
+          </div>
+          <div style="height:22px"></div>
+        </article>
+
+        <article class="card span-6 reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+          <h3 data-i18n="f4t">Прогресс и готовность</h3>
+          <p data-i18n="f4d">Готовность к экзамену в процентах, график занятий и карта тем, где больше всего ошибок.</p>
+          <div class="bars">
+            <div><span data-i18n="topic1">Перекрёстки</span><small>82%</small><i style="--w:82%"></i></div>
+            <div><span data-i18n="topic2">Дорожные знаки</span><small>67%</small><i style="--w:67%"></i></div>
+            <div><span data-i18n="topic3">Обгон и встречный разъезд</span><small>45%</small><i style="--w:45%"></i></div>
+          </div>
+          <p class="note" data-i18n="example">Цифры для примера</p>
+        </article>
+
+        <article class="card card--cobalt span-5 reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2.5 20h19L12 3Z"/><path d="M12 10v4.5M12 17.2v.3"/></svg></div>
+          <h3 data-i18n="f5t">Игра «Угадай знак»</h3>
+          <p data-i18n="f5d">10 знаков за минуту. Быстрая тренировка, когда есть свободная минута.</p>
+          <div class="signs">
+            <figure><img src="assets/img/signs/2.5.svg" alt="" loading="lazy"></figure>
+            <figure><img src="assets/img/signs/2.1.svg" alt="" loading="lazy"></figure>
+            <figure><img src="assets/img/signs/1.23.svg" alt="" loading="lazy"></figure>
+            <figure><img src="assets/img/signs/3.1.svg" alt="" loading="lazy"></figure>
+          </div>
+          <div class="mini-timer"><i></i></div>
+        </article>
+
+        <article class="card span-7 reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+          <h3 data-i18n="f6t">Справочник</h3>
+          <p data-i18n="f6d">Полный текст ПДД с официального портала Lex.uz и более 290 дорожных знаков с картинками. Поиск по номеру или названию.</p>
+          <div class="offline-chip"><span>Lex.uz</span><span data-i18n="chip290">290+ знаков</span><span data-i18n="chipSearch">Поиск по номеру</span></div>
+        </article>
+
+        <article class="card span-6 reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></div>
+          <h3 data-i18n="f7t">Напоминания и виджет</h3>
+          <p data-i18n="f7d">Цель на день, серия дней подряд, напоминание в удобное время и виджет на рабочем столе.</p>
+          <div class="widget" aria-hidden="true">
+            <div><b>7</b><span data-i18n="wStreak">дней подряд</span></div>
+            <div><b>24</b><span data-i18n="wToday">ответа сегодня</span></div>
+            <div><b>68%</b><span data-i18n="wReady">готовность</span></div>
+          </div>
+          <p class="note" data-i18n="example">Цифры для примера</p>
+        </article>
+
+        <article class="card span-6 reveal">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
+          <h3 data-i18n="f8t">Работает без интернета</h3>
+          <p data-i18n="f8d">Всё уже внутри приложения: вопросы, правила и знаки. Регистрация не нужна, прогресс хранится только на телефоне.</p>
+          <div class="offline-chip"><span data-i18n="chipNoNet">Без сети</span><span data-i18n="chipNoAcc">Без аккаунта</span><span data-i18n="chipDark">Тёмная тема</span><span data-i18n="chipVoice">Озвучка</span><span data-i18n="chipBig">Крупный текст</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SHOWCASE ============ -->
+  <section class="section section--alt">
+    <div class="wrap">
+      <div class="show">
+        <div class="show__media reveal"><div class="phone"><img src="assets/img/screens/explanation.png" alt="Экран урока: разбор ответа про знак «Пересечение с трамвайной линией»" data-i18n-alt="altExplain" width="1080" height="2160" loading="lazy"></div></div>
+        <div class="show__text reveal">
+          <span class="kicker" data-i18n="s1k">Разбор</span>
+          <h3 data-i18n="s1t">Не просто «верно» или «неверно»</h3>
+          <p data-i18n="s1d">После каждого ответа — объяснение: почему этот вариант правильный и почему другие нет. Нужен источник — правило открывается в один касание.</p>
+          <ul class="ticks">
+            <li data-i18n="s1a">Ссылка на пункт ПДД</li>
+            <li data-i18n="s1b">Озвучка разбора</li>
+            <li data-i18n="s1c">Сложные вопросы можно сохранить в закладки</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="show show--flip">
+        <div class="show__media reveal"><div class="phone"><img src="assets/img/screens/sign-card.png" alt="Карточка знака 3.35 «Экологическая зона» в справочнике" data-i18n-alt="altSign" width="1080" height="2160" loading="lazy"></div></div>
+        <div class="show__text reveal">
+          <span class="kicker" data-i18n="s2k">Справочник</span>
+          <h3 data-i18n="s2t">Правила и знаки всегда под рукой</h3>
+          <p data-i18n="s2d">Полный текст ПДД с Lex.uz и карточки знаков с описанием. Найдите нужное по номеру или по названию — даже без сети.</p>
+          <ul class="ticks">
+            <li data-i18n="s2a">Более 290 знаков с картинками</li>
+            <li data-i18n="s2b">Дата сверки с Lex.uz прямо в приложении</li>
+            <li data-i18n="s2c">Русский и узбекский — переключение в одно касание</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW ============ -->
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="head head--center reveal">
+        <span class="kicker" data-i18n="howK">Как это работает</span>
+        <h2 data-i18n="howT">Три шага до уверенности</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <h3 data-i18n="st1t">Выберите язык и цель</h3>
+          <p data-i18n="st1d">Русский или узбекский, сколько вопросов в день. Без регистрации — сразу к делу.</p>
+        </div>
+        <div class="step reveal">
+          <h3 data-i18n="st2t">Занимайтесь по 5 минут</h3>
+          <p data-i18n="st2d">Короткий урок, разбор каждого ответа. Ошибки вернутся через 1, 3, 7 и 14 дней.</p>
+        </div>
+        <div class="step reveal">
+          <h3 data-i18n="st3t">Проверьте себя на экзамене</h3>
+          <p data-i18n="st3d">20 вопросов за 25 минут. Готовность в процентах подскажет, когда вы готовы.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HONESTY ============ -->
+  <section class="section section--alt">
+    <div class="wrap">
+      <div class="honest reveal">
+        <div class="honest__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
+        <div>
+          <h2 data-i18n="honT">Честно о том, что внутри</h2>
+          <ul>
+            <li data-i18n="hon1"><strong>Вопросы — авторские.</strong> Сейчас это черновики, их проверяет инструктор автошколы. Мы не выдаём их за официальные экзаменационные билеты.</li>
+            <li data-i18n="hon2"><strong>Тексты правил</strong> взяты с официального портала Lex.uz.</li>
+            <li data-i18n="hon3"><strong>Независимый проект.</strong> Yoʻl Lab не связан с ГСБДД МВД и не заменяет обучение в автошколе.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRIVACY ============ -->
+  <section class="section">
+    <div class="wrap">
+      <div class="privacy-band reveal">
+        <div>
+          <span class="kicker" style="color:var(--teal)" data-i18n="privK">Конфиденциальность</span>
+          <h2 data-i18n="privT">Ваши данные остаются на телефоне</h2>
+          <p data-i18n="privD">Ни рекламы, ни аналитики, ни трекеров. В релизной версии у приложения даже нет разрешения на доступ в интернет.</p>
+          <a class="btn btn--ghost" href="privacy.html" data-keep-lang data-i18n="privBtn">Политика конфиденциальности</a>
+        </div>
+        <div class="zero" aria-hidden="true">0<small data-i18n="zero">данных собирается</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section section--alt" id="faq">
+    <div class="wrap">
+      <div class="head head--center reveal">
+        <span class="kicker" data-i18n="faqK">Вопросы</span>
+        <h2 data-i18n="faqT">Частые вопросы</h2>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary data-i18n="q1">Нужен ли интернет?</summary>
+          <p data-i18n="a1">Нет. Вопросы, правила и знаки уже внутри приложения. Интернет нужен только чтобы установить его из Google Play.</p>
+        </details>
+        <details>
+          <summary data-i18n="q2">Нужно ли регистрироваться?</summary>
+          <p data-i18n="a2">Нет. Можно указать имя или прозвище в профиле, но это необязательно и хранится только на телефоне.</p>
+        </details>
+        <details>
+          <summary data-i18n="q3">Для какой категории прав?</summary>
+          <p data-i18n="a3">Для категории B — теоретическая часть экзамена по Правилам дорожного движения Республики Узбекистан.</p>
+        </details>
+        <details>
+          <summary data-i18n="q4">Это официальные экзаменационные вопросы?</summary>
+          <p data-i18n="a4">Нет. Вопросы авторские и сейчас проходят проверку инструктором. Тексты правил — с официального портала Lex.uz. Приложение не связано с ГСБДД МВД.</p>
+        </details>
+        <details>
+          <summary data-i18n="q5">Как перенести прогресс на другой телефон?</summary>
+          <p data-i18n="a5">В настройках есть резервная копия: приложение копирует результаты в буфер обмена, а вы сами решаете, куда их сохранить. На новом телефоне их можно восстановить.</p>
+        </details>
+        <details>
+          <summary data-i18n="q6">Можно ли переключить язык?</summary>
+          <p data-i18n="a6">Да, русский и узбекский (латиница) переключаются в одно касание, прогресс при этом сохраняется.</p>
+        </details>
+        <details>
+          <summary data-i18n="q7">Как удалить свои данные?</summary>
+          <p data-i18n="a7">«Настройки → Сбросить прогресс» или удаление приложения стирают всё. На серверах ничего нет — мы ничего не собираем.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta">
+    <div class="wrap reveal">
+      <img src="assets/img/logo.svg" alt="" width="96" height="96" loading="lazy">
+      <h2 data-i18n="ctaT">Начните с первого урока</h2>
+      <p data-i18n="ctaD">Пять минут сегодня — и правило вернётся завтра, чтобы закрепиться.</p>
+      <a class="btn btn--play" data-play href="#" aria-disabled="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.6v16.8c0 .8.9 1.3 1.6.9l14-8.4c.7-.4.7-1.4 0-1.8l-14-8.4C5.9 2.3 5 2.8 5 3.6Z" fill="#a9e4e7"/></svg>
+        <span><small data-i18n="playSmall">Скоро в</small><b>Google Play</b></span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__row">
+      <a class="brand" href="#top"><img src="assets/img/logo.svg" alt="" width="30" height="30">Yoʻl Lab</a>
+      <nav aria-label="Ссылки" data-i18n-aria="footNav">
+        <a href="#features" data-i18n="navFeatures">Возможности</a>
+        <a href="#faq" data-i18n="navFaq">Вопросы</a>
+        <a href="privacy.html" data-keep-lang data-i18n="navPrivacy">Конфиденциальность</a>
+        <a href="https://lex.uz" rel="noopener" target="_blank">Lex.uz ↗</a>
+      </nav>
+    </div>
+    <p class="footer__legal" data-i18n="legal">Yoʻl Lab — независимый учебный тренажёр. Не связан с ГСБДД МВД Республики Узбекистан и не заменяет обучение в автошколе. Тексты правил — с официального портала Lex.uz; изображения знаков — общественное достояние (Wikimedia Commons).</p>
+    <p class="footer__legal">© 2026 Yoʻl Lab</p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

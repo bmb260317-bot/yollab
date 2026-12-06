@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="1024" height="1024">
+  <title>Yo‘l Lab</title>
+  <defs>
+    <clipPath id="tile"><rect width="200" height="200" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="200" height="200" fill="#3747BD"/>
+    <path d="M100 240 V118 Q100 100 86 86 L50 50 M100 118 Q100 100 114 86 L150 50"
+          fill="none" stroke="#F2F3F8" stroke-width="40" stroke-linejoin="round"/>
+    <path d="M100 236 V118 Q100 100 86 86 L58 58 M100 118 Q100 100 114 86 L142 58"
+          fill="none" stroke="#3747BD" stroke-width="4" stroke-dasharray="11 9"/>
+    <circle cx="150" cy="48" r="24.5" fill="#3747BD"/>
+    <circle cx="150" cy="48" r="22" fill="#3D7A52"/>
+    <path d="M140 48 L147 55 L161 41" fill="none" stroke="#FFFFFF" stroke-width="6"
+          stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

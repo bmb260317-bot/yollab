@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <title>3.35 Ecological zone</title>
+  <circle cx="300" cy="300" r="295" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+  <circle cx="300" cy="300" r="262" fill="none" stroke="#ff0000" stroke-width="58"/>
+  <g fill="none" stroke="#000000" stroke-width="9" stroke-linejoin="miter" stroke-miterlimit="1.6">
+    <path transform="translate(133.0,182)" d="M34,0 H0 V48 H34 M0,24 H28"/>
+    <path transform="translate(179.0,182)" d="M0,0 V48 M34,0 L3,26.400000000000002 M10.88,20.16 L34,48"/>
+    <path transform="translate(225.0,182)" d="M17,0 C37,0 37,48 17,48 C-3,48 -3,0 17,0 Z"/>
+    <path transform="translate(295.0,182)" d="M0,0 H34 L0,48 H34"/>
+    <path transform="translate(341.0,182)" d="M17,0 C37,0 37,48 17,48 C-3,48 -3,0 17,0 Z"/>
+    <path transform="translate(387.0,182)" d="M0,48 V0 L34,48 V0"/>
+    <path transform="translate(433.0,182)" d="M0,48 L17,0 L34,48 M6.800000000000001,31.68 H27.200000000000003"/>
+    <path transform="translate(133.0,282)" d="M34,0 H0 V48 H34 M0,24 H28"/>
+    <path transform="translate(179.0,282)" d="M34,9.600000000000001 C27.200000000000003,-2 17,0 17,0 C-3,0 -3,48 17,48 C27.200000000000003,48 34,38.400000000000006 34,38.400000000000006"/>
+    <path transform="translate(225.0,282)" d="M17,0 C37,0 37,48 17,48 C-3,48 -3,0 17,0 Z"/>
+    <path transform="translate(295.0,282)" d="M0,0 H34 L0,48 H34"/>
+    <path transform="translate(341.0,282)" d="M17,0 C37,0 37,48 17,48 C-3,48 -3,0 17,0 Z"/>
+    <path transform="translate(387.0,282)" d="M0,48 V0 L34,48 V0"/>
+    <path transform="translate(433.0,282)" d="M34,0 H0 V48 H34 M0,24 H28"/>
+  </g>
+  <rect x="120" y="258" width="360" height="10" fill="#000000"/>
+  <g fill="#2e9e3e">
+    <path d="M296,452 C230,456 186,420 174,372 C232,358 286,384 296,452 Z"/>
+    <path d="M304,452 C318,388 370,350 434,360 C428,414 372,454 304,452 Z"/>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round">
+    <path d="M290,446 C262,418 230,396 190,378"/>
+    <path d="M310,446 C344,414 380,384 424,366"/>
+  </g>
+</svg>
