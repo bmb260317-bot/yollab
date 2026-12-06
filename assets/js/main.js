@@ -130,7 +130,7 @@
     q6: 'Tilni almashtirsa boʻladimi?',
     a6: 'Ha. Oʻzbek (lotin) va rus tillari bir bosishda almashadi, natijalar saqlanadi.',
     q7: 'Maʼlumotlarimni qanday oʻchiraman?',
-    a7: '«Sozlamalar → Natijalarni oʻchirish»ni oching yoki ilovani oʻchiring. Serverlarda hech narsa yoʻq: biz hech narsa yigʻmaymiz.',
+    a7: '«Sozlamalar → Natijani oʻchirish»ni oching yoki ilovani oʻchiring. Serverlarda hech narsa yoʻq: biz hech narsa yigʻmaymiz.',
     ctaT: 'Birinchi darsdan boshlang',
     ctaD: 'Bugun besh daqiqa — ertaga qoida mustahkamlanish uchun qaytadi.',
     footNav: 'Havolalar',
