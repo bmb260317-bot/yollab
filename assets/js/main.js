@@ -1,9 +1,9 @@
-// Yoʻl Lab landing: language switch (RU/UZ), theme switch, small effects.
+// Yolly landing: language switch (RU/UZ), theme switch, small effects.
 (function () {
   'use strict';
 
-  // Set this to the Google Play link once the app is published.
-  var PLAY_URL = '';
+  // Store links: fill each one in once it is live. An empty link shows "soon".
+  var STORE_URL = { play: '', apple: '', tg: '' };
 
   var UZ = {
     skip: 'Asosiy qismga',
@@ -17,8 +17,11 @@
     eyebrow: 'Oʻzbekiston Respublikasi YHQ · B toifasi',
     heroTitle: 'YHQ — <em>kuniga&nbsp;5&nbsp;daqiqa</em>',
     heroLead: 'Chizmali darslar, xatolar tahlili va sinov imtihoni — internetsiz.',
-    playSmall: 'Tez orada',
-    playSmallLive: 'Yuklab oling',
+    startFree: 'Bepul boshlash',
+    storeSoon: 'Tez orada',
+    storeLive_play: 'Yuklab oling',
+    storeLive_apple: 'Yuklab oling',
+    storeLive_tg: 'Orqali ochish',
     heroMore: 'Batafsil koʻrish',
     fact1: 'Internetsiz',
     fact2: 'Roʻyxatdan oʻtmasdan',
@@ -109,7 +112,7 @@
     honT: 'Savollar haqida halol',
     hon1: '<strong>Savollar mualliflik savollari.</strong> Hozir ular qoralama, ularni avtomaktab instruktori tekshirmoqda. Bu rasmiy imtihon savollari emas.',
     hon2: '<strong>Qoidalar matni</strong> rasmiy Lex.uz portalidan olingan.',
-    hon3: '<strong>Mustaqil loyiha.</strong> Yoʻl Lab IIV YHXBB bilan bogʻliq emas va avtomaktabdagi taʼlim oʻrnini bosmaydi.',
+    hon3: '<strong>Mustaqil loyiha.</strong> Yolly IIV YHXBB bilan bogʻliq emas va avtomaktabdagi taʼlim oʻrnini bosmaydi.',
     privK: 'Maxfiylik',
     privT: 'Maʼlumotlar sizda qoladi',
     privD: 'Reklama, analitika va kuzatuvchilar yoʻq. Reliz versiyasida ilovada hatto internetga kirish ruxsati ham yoʻq.',
@@ -134,7 +137,7 @@
     ctaT: 'Birinchi darsdan boshlang',
     ctaD: 'Bugun besh daqiqa — ertaga qoida mustahkamlanish uchun qaytadi.',
     footNav: 'Havolalar',
-    legal: 'Yoʻl Lab — mustaqil oʻquv trenajyori. IIV YHXBB bilan bogʻliq emas va avtomaktab oʻrnini bosmaydi. Qoidalar matni — Lex.uz dan, belgilar tasvirlari — jamoat mulki.',
+    legal: 'Yolly — mustaqil oʻquv trenajyori. IIV YHXBB bilan bogʻliq emas va avtomaktab oʻrnini bosmaydi. Qoidalar matni — Lex.uz dan, belgilar tasvirlari — jamoat mulki.',
     // policy page
     polTitle: 'Maxfiylik siyosati',
     polLead: 'Ilova shaxsiy maʼlumotlarni yigʻmaydi. Batafsil quyida.',
@@ -144,11 +147,13 @@
   var META = {
     ru: { title: null, desc: null },
     uz: {
-      title: 'Yoʻl Lab — Oʻzbekiston YHQ trenajyori, B toifasi',
+      title: 'Yolly — Oʻzbekiston YHQ trenajyori, B toifasi',
       desc: 'B toifasi uchun Oʻzbekiston YHQ oflayn trenajyori: 5 daqiqalik darslar, sinov imtihoni, xatolar tahlili, belgilar maʼlumotnomasi. Oʻzbek va rus tillarida.'
     },
-    uzPolicy: 'Maxfiylik siyosati — Yoʻl Lab'
+    uzPolicy: 'Maxfiylik siyosati — Yolly'
   };
+
+  var RU_LIVE = { storeLive_play: 'Скачайте в', storeLive_apple: 'Загрузите в', storeLive_tg: 'Открыть в' };
 
   var doc = document.documentElement;
   var nodes = Array.prototype.slice.call(document.querySelectorAll('[data-i18n]'));
@@ -169,8 +174,9 @@
     doc.lang = lang;
     nodes.forEach(function (n) {
       var k = n.getAttribute('data-i18n');
-      if (k === 'playSmall' && PLAY_URL) k = 'playSmallLive';
-      n.innerHTML = lang === 'uz' && UZ[k] != null ? UZ[k] : (k === 'playSmallLive' ? 'Скачайте в' : n._ru);
+      var store = k === 'storeSoon' && n.closest('[data-store]');
+      if (store && STORE_URL[store.getAttribute('data-store')]) k = 'storeLive_' + store.getAttribute('data-store');
+      n.innerHTML = lang === 'uz' && UZ[k] != null ? UZ[k] : (RU_LIVE[k] || n._ru);
     });
     ariaNodes.forEach(function (n) {
       var k = n.getAttribute('data-i18n-aria');
@@ -223,10 +229,11 @@
     });
   }
 
-  // Store buttons: a placeholder until the app is live.
-  document.querySelectorAll('[data-play]').forEach(function (a) {
-    if (PLAY_URL) {
-      a.href = PLAY_URL;
+  // Store badges: a placeholder until each link is live.
+  document.querySelectorAll('[data-store]').forEach(function (a) {
+    var url = STORE_URL[a.getAttribute('data-store')];
+    if (url) {
+      a.href = url;
       a.removeAttribute('aria-disabled');
       a.target = '_blank';
       a.rel = 'noopener';
@@ -234,6 +241,14 @@
       a.addEventListener('click', function (e) { e.preventDefault(); });
     }
   });
+  // "Start free" opens Google Play once it is live, the features until then.
+  if (STORE_URL.play) {
+    document.querySelectorAll('[data-start]').forEach(function (a) {
+      a.href = STORE_URL.play;
+      a.target = '_blank';
+      a.rel = 'noopener';
+    });
+  }
 
   // Header background once the page scrolls.
   var header = document.querySelector('.header');

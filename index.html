@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Yoʻl Lab — тренажёр ПДД Узбекистана, категория B</title>
+<title>Yolly — тренажёр ПДД Узбекистана, категория B</title>
 <meta name="description" content="Офлайн-тренажёр ПДД Узбекистана для категории B: уроки по 5 минут, пробный экзамен, разбор ошибок, справочник знаков. На русском и узбекском, без интернета и регистрации.">
 <meta name="theme-color" content="#17203b">
 <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
@@ -11,7 +11,7 @@
 <link rel="alternate" hreflang="ru" href="./?lang=ru">
 <link rel="alternate" hreflang="uz" href="./?lang=uz">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Yoʻl Lab — тренажёр ПДД Узбекистана">
+<meta property="og:title" content="Yolly — тренажёр ПДД Узбекистана">
 <meta property="og:description" content="Уроки по 5 минут, пробный экзамен и справочник знаков. Без интернета. RU / UZ.">
 <meta property="og:image" content="assets/img/og.png">
 <link rel="preload" href="assets/fonts/Manrope.ttf" as="font" type="font/ttf" crossorigin>
@@ -34,9 +34,9 @@
 
 <header class="header" id="top">
   <div class="wrap header__row">
-    <a class="brand" href="#top" aria-label="Yoʻl Lab">
+    <a class="brand" href="#top" aria-label="Yolly">
       <img src="assets/img/logo.svg" alt="" width="36" height="36">
-      Yoʻl Lab
+      Yolly
     </a>
     <nav class="nav" aria-label="Разделы" data-i18n-aria="navLabel">
       <a href="#features" data-i18n="navFeatures">Возможности</a>
@@ -66,11 +66,12 @@
         <h1 data-i18n="heroTitle">ПДД — <em>по&nbsp;5&nbsp;минут</em></h1>
         <p class="hero__lead" data-i18n="heroLead">Уроки на схемах, разбор ошибок и пробный экзамен — без интернета.</p>
         <div class="hero__cta">
-          <a class="btn btn--play" data-play href="#" aria-disabled="true">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.6v16.8c0 .8.9 1.3 1.6.9l14-8.4c.7-.4.7-1.4 0-1.8l-14-8.4C5.9 2.3 5 2.8 5 3.6Z" fill="#3747bd"/><path d="M5 3.6 14 12l-9 8.4" fill="none" stroke="#a9e4e7" stroke-width="1.6" stroke-linejoin="round"/></svg>
-            <span><small data-i18n="playSmall">Скоро в</small><b>Google Play</b></span>
-          </a>
-          <a class="btn btn--ghost" href="#features" data-i18n="heroMore">Смотреть возможности</a>
+          <a class="btn btn--start" data-start href="#features"><span data-i18n="startFree">Начать бесплатно</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+          <div class="stores">
+            <a class="store" data-store="play" href="#" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.5.7-.5 1.2v17.2c0 .5.2.9.5 1.2L13.3 12z" fill="#00c3ff"/><path d="M3.6 2.2 13.3 12l3-3L5 2.5c-.5-.3-1-.4-1.4-.3z" fill="#00e676"/><path d="M3.6 21.8c.4.1.9 0 1.4-.3l11.3-6.5-3-3z" fill="#ff3d48"/><path d="M16.3 9 13.3 12l3 3 3.4-2c1-.6 1-1.4 0-2z" fill="#ffd400"/></svg><span><small data-i18n="storeSoon">Скоро в</small><b>Google Play</b></span></a>
+            <a class="store" data-store="apple" href="#" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.65zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.68-1.1 1.76-.96 2.8 1.02.08 2.05-.52 2.68-1.28z"/></svg><span><small data-i18n="storeSoon">Скоро в</small><b>App Store</b></span></a>
+            <a class="store store--tg" data-store="tg" href="#" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path fill="#1b7fc4" d="M5.4 11.7 17 7.2c.6-.2 1.1.1.9.9l-2 9.3c-.1.7-.6.8-1.1.5l-3-2.2-1.5 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.7-5.1c.2-.2 0-.3-.4-.1l-7 4.4-3-.9c-.7-.2-.7-.6.2-.9z"/></svg><span><small data-i18n="storeSoon">Скоро в</small><b>Telegram</b></span></a>
+          </div>
         </div>
         <ul class="hero__facts">
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="fact1">Без интернета</span></li>
@@ -291,7 +292,7 @@
           <ul>
             <li data-i18n="hon1"><strong>Вопросы авторские.</strong> Сейчас это черновики, их проверяет инструктор автошколы. Это не официальные экзаменационные вопросы.</li>
             <li data-i18n="hon2"><strong>Тексты правил</strong> взяты с официального портала Lex.uz.</li>
-            <li data-i18n="hon3"><strong>Независимый проект.</strong> Yoʻl Lab не связан с ГСБДД МВД и не заменяет обучение в автошколе.</li>
+            <li data-i18n="hon3"><strong>Независимый проект.</strong> Yolly не связан с ГСБДД МВД и не заменяет обучение в автошколе.</li>
           </ul>
         </div>
       </div>
@@ -359,10 +360,14 @@
       <img src="assets/img/logo.svg" alt="" width="96" height="96" loading="lazy">
       <h2 data-i18n="ctaT">Начните с первого урока</h2>
       <p data-i18n="ctaD">Пять минут сегодня — и правило вернётся завтра, чтобы закрепиться.</p>
-      <a class="btn btn--play" data-play href="#" aria-disabled="true">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.6v16.8c0 .8.9 1.3 1.6.9l14-8.4c.7-.4.7-1.4 0-1.8l-14-8.4C5.9 2.3 5 2.8 5 3.6Z" fill="#a9e4e7"/></svg>
-        <span><small data-i18n="playSmall">Скоро в</small><b>Google Play</b></span>
-      </a>
+      <div class="cta__actions">
+        <a class="btn btn--start" data-start href="#features"><span data-i18n="startFree">Начать бесплатно</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        <div class="stores">
+          <a class="store" data-store="play" href="#" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.5.7-.5 1.2v17.2c0 .5.2.9.5 1.2L13.3 12z" fill="#00c3ff"/><path d="M3.6 2.2 13.3 12l3-3L5 2.5c-.5-.3-1-.4-1.4-.3z" fill="#00e676"/><path d="M3.6 21.8c.4.1.9 0 1.4-.3l11.3-6.5-3-3z" fill="#ff3d48"/><path d="M16.3 9 13.3 12l3 3 3.4-2c1-.6 1-1.4 0-2z" fill="#ffd400"/></svg><span><small data-i18n="storeSoon">Скоро в</small><b>Google Play</b></span></a>
+          <a class="store" data-store="apple" href="#" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.65zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.68-1.1 1.76-.96 2.8 1.02.08 2.05-.52 2.68-1.28z"/></svg><span><small data-i18n="storeSoon">Скоро в</small><b>App Store</b></span></a>
+          <a class="store store--tg" data-store="tg" href="#" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path fill="#1b7fc4" d="M5.4 11.7 17 7.2c.6-.2 1.1.1.9.9l-2 9.3c-.1.7-.6.8-1.1.5l-3-2.2-1.5 1.4c-.2.2-.3.3-.6.3l.2-3.1 5.7-5.1c.2-.2 0-.3-.4-.1l-7 4.4-3-.9c-.7-.2-.7-.6.2-.9z"/></svg><span><small data-i18n="storeSoon">Скоро в</small><b>Telegram</b></span></a>
+        </div>
+      </div>
     </div>
   </section>
 </main>
@@ -370,7 +375,7 @@
 <footer class="footer">
   <div class="wrap">
     <div class="footer__row">
-      <a class="brand" href="#top"><img src="assets/img/logo.svg" alt="" width="30" height="30">Yoʻl Lab</a>
+      <a class="brand" href="#top"><img src="assets/img/logo.svg" alt="" width="30" height="30">Yolly</a>
       <nav aria-label="Ссылки" data-i18n-aria="footNav">
         <a href="#features" data-i18n="navFeatures">Возможности</a>
         <a href="#faq" data-i18n="navFaq">Ответы</a>
@@ -378,8 +383,8 @@
         <a href="https://lex.uz" rel="noopener" target="_blank">Lex.uz ↗</a>
       </nav>
     </div>
-    <p class="footer__legal" data-i18n="legal">Yoʻl Lab — независимый учебный тренажёр. Не связан с ГСБДД МВД и не заменяет автошколу. Тексты правил — с Lex.uz, изображения знаков — общественное достояние.</p>
-    <p class="footer__legal">© 2026 Yoʻl Lab</p>
+    <p class="footer__legal" data-i18n="legal">Yolly — независимый учебный тренажёр. Не связан с ГСБДД МВД и не заменяет автошколу. Тексты правил — с Lex.uz, изображения знаков — общественное достояние.</p>
+    <p class="footer__legal">© 2026 Yolly</p>
   </div>
 </footer>
 

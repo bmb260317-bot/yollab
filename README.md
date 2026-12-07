@@ -1,5 +1,5 @@
-# Yoʻl Lab
+# Yolly
 
-Сайт офлайн-тренажёра ПДД Узбекистана Yoʻl Lab.
+Сайт офлайн-тренажёра ПДД Узбекистана Yolly.
 
-Sayt: Oʻzbekiston YHQ oflayn trenajyori Yoʻl Lab.
+Sayt: Oʻzbekiston YHQ oflayn trenajyori Yolly.
